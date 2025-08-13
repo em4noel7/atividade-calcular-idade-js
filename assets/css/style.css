@@ -1,0 +1,78 @@
+body {
+    background-image: url(../imagens/imagem-fundo.jpg);
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    align-items: center;
+}
+
+section {
+    display: flex;
+    background-color: #4b5c49;
+    width: 40vw;
+    height: 60vh;
+    gap: 1vw;
+    flex-direction: column;
+    justify-content: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center; 
+    font-size: 1vw;
+
+    
+}
+
+h1 {
+    color: white;
+    text-align: center;
+    font-size: 2vw;
+}
+
+input{
+    width: 30vw;
+    height: 3.5vh;
+    border: none;
+    border-radius: 5px;
+}
+
+label {
+    color: white;
+    text-align: center;
+    
+}
+
+button {
+    background-color: #f1c21a;
+    color: #4b5c49;
+    font-weight: 900;
+    border: none;
+    border-radius: 10px;
+    width: 30vw;
+    height: 3.5vh;
+}
+
+p {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center; 
+    font-size: 1vw;
+
+   
+}
+
+img{
+  display: flex;
+  justify-content: center;
+  width: 30vw;
+  align-items: center;
+  margin-left: 4vw;
+
+}
+
